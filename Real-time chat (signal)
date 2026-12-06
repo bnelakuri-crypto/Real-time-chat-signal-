@@ -1,0 +1,23 @@
+RealTimeChatSignalR/
+│
+├── Controllers/
+│   └── HomeController.cs
+│
+├── Hubs/
+│   └── ChatHub.cs
+│
+├── Models/
+│   └── Message.cs
+│
+├── Views/
+│   └── Home/
+│       └── Index.cshtml
+│
+├── wwwroot/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── chat.js
+│
+├── Program.cs
+└── appsettings.json
